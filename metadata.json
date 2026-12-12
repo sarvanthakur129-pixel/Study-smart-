@@ -1,0 +1,6 @@
+{
+  "name": "STUDY SMART",
+  "description": "UP Board Classes 9-12 Hindi-first study platform with chapter notes, online tests, study timetable, formula library, video lessons, AI teacher, and photo question solver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
